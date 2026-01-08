@@ -1,0 +1,150 @@
+{
+  "heading": "G4_Suffix",
+  "topics": [
+    {
+      "heading": "Suffix",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which word means \"in a quiet way\"?",
+    "options": [{ "text": "quietment" }, { "text": "quietly" }, { "text": "quietful" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Fill in the blank: The rainbow looked so ______ in the sky.",
+    "options": [{ "text": "colourful" }, { "text": "colourless" }, { "text": "colourment" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "What does \"speechless\" mean?",
+    "options": [{ "text": "The act of speaking" }, { "text": "Full of speech" }, { "text": "Without speech" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Which word means \"the act of developing\"?",
+    "options": [{ "text": "development" }, { "text": "developly" }, { "text": "developful" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Fill in the blank:<br> The magician performed his tricks very ______.",
+    "options": [{ "text": "magically" }, { "text": "magicalness" }, { "text": "magicless" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "What does \"enjoyment\" mean?",
+    "options": [{ "text": "Without enjoy" }, { "text": "In an enjoyable way" }, { "text": "The act of enjoying" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Which word means \"without care\"?",
+    "options": [{ "text": "carelessness" }, { "text": "careless" }, { "text": "carefully" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Fill in the blank:<br> They acted ______ during the play.",
+    "options": [{ "text": "dramaful" }, { "text": "dramatically" }, { "text": "dramaticness" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "What does \"sadness\" mean?",
+    "options": [{ "text": "Full of sadness" }, { "text": "In a sad way" }, { "text": "The state of being sad" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Which word means \"full of wonder\"?",
+    "options": [{ "text": "wonderly" }, { "text": "wonderful" }, { "text": "wonderment" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Fill in the blank:<br> The cat watched the bird very ______.",
+    "options": [{ "text": "carelessly" }, { "text": "carefully" }, { "text": "careful" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "What does \"thoughtless\" mean?",
+    "options": [{ "text": "Without thought" }, { "text": "Full of thought" }, { "text": "Thinking often" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Which word means \"the act of moving\"?",
+    "options": [{ "text": "movefulness" }, { "text": "movement" }, { "text": "movingly" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Fill in the blank:<br> The baby looked so ______ with her new hat.",
+    "options": [{ "text": "cheerless" }, { "text": "cheerfully" }, { "text": "cheerful" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "What does \"truthfulness\" mean?",
+    "options": [{ "text": "The act of being false" }, { "text": "The state of being truthful" }, { "text": "Without truth" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Which word means \"without end\"?",
+    "options": [{ "text": "endless" }, { "text": "endful" }, { "text": "endment" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Fill in the blank:<br> He worked ______ to finish the task on time.",
+    "options": [{ "text": "quickful" }, { "text": "quickly" }, { "text": "quickment" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "What does \"darkness\" mean?",
+    "options": [{ "text": "The state of being dark" }, { "text": "Full of dark" }, { "text": "Without dark" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Which word means \"in a brave way\"?",
+    "options": [{ "text": "bravery" }, { "text": "bravement" }, { "text": "bravely" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "What does \"quietness\" mean?",
+    "options": [{ "text": "Full of quiet" }, { "text": "The state of being quiet" }, { "text": "The act of being loud" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the idiom \"break a leg\" mean?",
+    "options": [{ "text": "Hurting yourself on purpose" }, { "text": "Wishing someone bad luck" }, { "text": "Wishing someone good luck" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the idiom \"pretty penny\" mean?",
+    "options": [{ "text": "A cheap item" }, { "text": "A large amount of money" }, { "text": "A lucky coin" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "What does the word \"firmly\" mean?",
+    "options": [{ "text": "In a weak way" }, { "text": "In a strong or steady way" }, { "text": "In a confused way" }],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
